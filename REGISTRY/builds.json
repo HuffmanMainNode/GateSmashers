@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "generation": 1,
+  "target_build_count": 13,
+  "status": "inventory-pending-verification",
+  "note": "Thirteen is the initial cohort target, not a claim of 13 completed builds. Historical PepeClaus entries are not automatically admitted.",
+  "builds": []
+}
