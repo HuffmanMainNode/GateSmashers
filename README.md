@@ -54,3 +54,17 @@ Statuses are distinct: proposed, planned, active, implemented, verified, release
 
 ---
 [HuffmanMainNode Initiative](https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative) is the companion account-tokenization record.
+
+## Documentation map
+
+| Area | Document |
+|---|---|
+| Mission and boundaries | [Project charter](PROJECT-CHARTER.md) · [Manifesto](MANIFESTO.md) · [Architecture](ARCHITECTURE.md) · [Glossary](docs/GLOSSARY.md) |
+| Build admission | [Build program](BUILD-PROGRAM.md) · [Admission standard](ADMISSION-AND-REVIEW.md) · [Build template](BUILD-TEMPLATE.md) |
+| Generations | [Generation 01](GENERATIONS/GENERATION-01.md) · [Lifecycle](GENERATION-LIFECYCLE.md) · [Roadmap](ROADMAP.md) |
+| Quality and releases | [Quality standards](QUALITY-STANDARDS.md) · [Release policy](RELEASE-POLICY.md) |
+| Token documentation | [Purpose](TOKEN/PURPOSE.md) · [Architecture](TOKEN/ARCHITECTURE.md) · [FAQ](TOKEN/FAQ.md) · [Allocation template](TOKEN/ALLOCATION-TEMPLATE.md) |
+| Token deployment | [Pre-deployment checklist](TOKEN/PREDEPLOYMENT-CHECKLIST.md) · [Launch runbook](TOKEN/LAUNCH-OPERATIONS.md) · [Deployment record](TOKEN/DEPLOYMENT-RECORD.md) |
+| Community and contribution | [Contributing](CONTRIBUTING.md) · [Code of conduct](COMMUNITY-CODE-OF-CONDUCT.md) · [Anti-scam standard](COMMUNITY-AND-ANTI-SCAM.md) · [Contributor recognition](CONTRIBUTOR-RECOGNITION.md) |
+| Governance and security | [Governance](GOVERNANCE.md) · [Decision process](GOVERNANCE/DECISION-PROCESS.md) · [Threat model](SECURITY/THREAT-MODEL.md) · [Incident response](OPERATIONS/INCIDENT-RESPONSE.md) |
+| Verification and reporting | [Status verification](OPERATIONS/STATUS-VERIFICATION.md) · [Project status report](docs/PROJECT-STATUS-REPORT.md) · [Registry](REGISTRY/README.md) |
