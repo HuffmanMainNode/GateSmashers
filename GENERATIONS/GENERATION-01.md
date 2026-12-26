@@ -1,30 +1,37 @@
 # Generation 01 — Initial Build Cohort
 
 **Target size:** 13 builds  
-**Status:** Inventory pending verification
+**Current state:** 8 preliminary candidates identified; 0 admitted; 5 slots not yet identified.
 
-The Generation 01 target is an initial cohort of 13 builds. This page does not claim that 13 builds have been selected, implemented, released, or verified.
+Thirteen is the initial cohort target, not a claim that 13 builds have been selected, implemented, released, or verified. The target does not override admission standards.
+
+## Candidate discovery
+
+Eight public repositories under the HuffmanMainNode account were identified for owner review. They are not admitted and are not counted as GateSmashers builds yet.
+
+See the [Generation 01 Candidate Review Queue](../docs/GENERATION-01-CANDIDATE-REVIEW.md) for their README-described scopes and required checks.
+
+## Cohort status
+
+| Measure | Count | Meaning |
+|---|---:|---|
+| Initial target | 13 | Intended cohort size |
+| Preliminary candidates | 8 | Identified for review only |
+| Admitted builds | 0 | None approved by this registry yet |
+| Implemented GateSmashers builds | 0 | No implementation claim made |
+| Unassigned slots | 5 | Candidates not yet identified |
 
 ## Admission gate
 
-Before an entry is listed as an admitted build, verify its canonical repository, owner, purpose, license, provenance, maintainer, current status, release evidence, and fit with the GateSmashers charter.
+Before an entry is admitted, verify its canonical repository, owner intent, license, provenance, maintainer, current status, release evidence, quality, security notes, and fit with the movement. Record the decision and supporting evidence.
 
-## Registry
+## Important distinctions
 
-| Build ID | Name | Repository | Status |
-|---|---|---|---|
-| GS-001 | Pending reconciliation | Not assigned | Proposed |
-| GS-002 | Pending reconciliation | Not assigned | Proposed |
-| GS-003 | Pending reconciliation | Not assigned | Proposed |
-| GS-004 | Pending reconciliation | Not assigned | Proposed |
-| GS-005 | Pending reconciliation | Not assigned | Proposed |
-| GS-006 | Pending reconciliation | Not assigned | Proposed |
-| GS-007 | Pending reconciliation | Not assigned | Proposed |
-| GS-008 | Pending reconciliation | Not assigned | Proposed |
-| GS-009 | Pending reconciliation | Not assigned | Proposed |
-| GS-010 | Pending reconciliation | Not assigned | Proposed |
-| GS-011 | Pending reconciliation | Not assigned | Proposed |
-| GS-012 | Pending reconciliation | Not assigned | Proposed |
-| GS-013 | Pending reconciliation | Not assigned | Proposed |
+- A candidate is not an admitted build.
+- A public repository is not automatically open source; check its license.
+- A README is not proof that a feature is implemented.
+- A passing workflow is not a security audit.
+- Historical PepeClaus or Gatecrashers materials are not automatically part of this generation.
+- No existing repository is modified or rebranded merely by appearing in a candidate review queue.
 
-Do not replace these placeholders with historical project names until the owner-approved cohort is reconciled against live evidence. The historical 13-entry PepeClaus roadmap (one hub plus twelve technical projects) is not automatically the same as GateSmashers Generation 01.
+The cohort may be smaller than 13 if candidates do not meet the published standard. Future generations can expand beyond Generation 01.
