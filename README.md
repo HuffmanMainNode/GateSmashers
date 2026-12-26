@@ -1,0 +1,56 @@
+# GateSmashers
+
+**An independent open-source movement against gatekeeping in development.**
+
+GateSmashers represents the climb against unnecessary barriers to building, learning, researching, and contributing. It is a growing program for accessible tools, reproducible builds, practical documentation, and independent engineering.
+
+## Purpose
+
+The movement exists to make meaningful technical work more accessible and inspectable. Projects are admitted based on their purpose, provenance, license, maintainership, evidence, and fit with the movement—not simply because they share a name or token.
+
+The initial program is intended to begin with **13 builds in Generation 01**. That is an initial cohort, not a claim that all 13 are complete and not a limit on future generations. The actual list must be verified against live repositories before any build is described as active, released, or maintained.
+
+## Relationship to HuffmanMainNode
+
+- **GateSmashers:** this independent movement and build program.
+- **HuffmanMainNode Initiative:** [official record of the related account-tokenization initiative](https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative).
+- **HuffmanMainNode GitHub profile:** [creator identity](https://github.com/HuffmanMainNode).
+
+The projects are connected by their creator and shared principles, but retain separate purposes, documentation, and proposed token concepts. Neither token is required to use software, read documentation, submit issues, or contribute.
+
+## Token status
+
+**No GateSmashers token deployment is recorded as complete here.** No mint address, ticker, supply, allocation, creator wallet, treasury wallet, or final authority configuration is being represented as verified. The proposed initial venue is Pump.fun on Solana, subject to independent pre-deployment review.
+
+Token ownership does not grant ownership of this movement, its repositories, source code, intellectual property, operating revenue, or future work. It does not guarantee governance power, access, rewards, liquidity, appreciation, or financial return.
+
+## Build standards
+
+Every admitted build must have a verifiable repository, a defined scope and non-goals, license and provenance information, a maintainer, an honest status, release evidence where applicable, known limitations, security notes, and a contribution route.
+
+Statuses are distinct: proposed, planned, active, implemented, verified, released, maintained, paused, and archived. A plan is not an implementation; a passing check is not proof of product quality.
+
+## Participation
+
+- No purchase or holding requirement to contribute.
+- No paid shilling, fake engagement, purchased followers, or artificial trading volume.
+- Contributor recognition is based on verifiable accepted work.
+- Bounties or grants require published scope, funding, acceptance criteria, and payment evidence.
+- Each build retains its own license and maintainer authority.
+- Community channels are not official unless their ownership and status are verified and published here.
+
+## Repository guide
+
+- [Project charter](PROJECT-CHARTER.md)
+- [Manifesto](MANIFESTO.md)
+- [Build program](BUILD-PROGRAM.md)
+- [Generation 01 status](GENERATIONS/GENERATION-01.md)
+- [Token purpose and status](TOKEN/PURPOSE.md)
+- [Risk disclosures](TOKEN/RISK-DISCLOSURES.md)
+- [Deployment record](TOKEN/DEPLOYMENT-RECORD.md)
+- [Contribution policy](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
+- [Build registry](REGISTRY/README.md)
+
+---
+[HuffmanMainNode Initiative](https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative) is the companion account-tokenization record.
