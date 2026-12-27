@@ -39,6 +39,10 @@ Statuses are distinct: proposed, planned, active, implemented, verified, release
 - Each build retains its own license and maintainer authority.
 - Community channels are not official unless their ownership and status are verified and published here.
 
+## AI market research
+
+- [AI market cost barriers and GateSmashers opportunities](RESEARCH/AI-MARKET-COST-BARRIERS-AND-GATESMASHERS-OPPORTUNITY-2026-12-26.md) — published pricing examples, expensive AI capability barriers, candidate-fit analysis, links to the original thirteen-project rebuild, and proposed next work.
+
 ## Repository guide
 
 - [Why GateSmashers exists](WHY-GATESMASHERS.md)
