@@ -42,6 +42,7 @@ Statuses are distinct: proposed, planned, active, implemented, verified, release
 ## AI market research
 
 - [AI market cost barriers and GateSmashers opportunities](RESEARCH/AI-MARKET-COST-BARRIERS-AND-GATESMASHERS-OPPORTUNITY-2026-12-26.md) — published pricing examples, expensive AI capability barriers, candidate-fit analysis, links to the original thirteen-project rebuild, and proposed next work.
+- [Open intelligence architecture research thesis](RESEARCH/OPEN-INTELLIGENCE-ARCHITECTURE-THESIS-2026-12-26.md) — testable hypotheses for modular intelligence, swarms, portable memory, local-first execution, resource sharing, and reproducible evaluation.
 
 ## Repository guide
 
