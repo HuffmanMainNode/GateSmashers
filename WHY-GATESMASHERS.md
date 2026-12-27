@@ -59,7 +59,7 @@ You do not need to buy or hold a token to use, review, or contribute to GateSmas
 - **Maintain:** help triage issues, review pull requests, and keep project records accurate.
 - **Participate:** suggest problems worth solving and help newcomers find a first task.
 
-Begin with the [build program](../BUILD-PROGRAM.md), [admission and review standard](../ADMISSION-AND-REVIEW.md), and [contribution guide](../CONTRIBUTING.md). Check each repository's status before relying on it or building on top of it.
+Begin with the [build program](BUILD-PROGRAM.md), [admission and review standard](ADMISSION-AND-REVIEW.md), and [contribution guide](CONTRIBUTING.md). Check each repository's status before relying on it or building on top of it.
 
 ## What makes a project eligible?
 
@@ -95,7 +95,7 @@ No GateSmashers token deployment is recorded as complete in this repository. Do 
 
 ## Current status
 
-Generation 01 is a target cohort under qualification, not a completed set of thirteen releases. Consult [Generation 01](../GENERATIONS/GENERATION-01.md), the [candidate review queue](../docs/GENERATION-01-CANDIDATE-REVIEW.md), and the [build registry](../REGISTRY/README.md) for current records.
+Generation 01 is a target cohort under qualification, not a completed set of thirteen releases. Consult [Generation 01](GENERATIONS/GENERATION-01.md), the [candidate review queue](docs/GENERATION-01-CANDIDATE-REVIEW.md), and the [build registry](REGISTRY/README.md) for current records.
 
 - [GateSmashers repository](https://github.com/HuffmanMainNode/GateSmashers)
 - [HuffmanMainNode Initiative](https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative)
