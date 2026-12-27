@@ -41,6 +41,7 @@ Statuses are distinct: proposed, planned, active, implemented, verified, release
 
 ## Repository guide
 
+- [Why GateSmashers exists](WHY-GATESMASHERS.md)
 - [Project charter](PROJECT-CHARTER.md)
 - [Manifesto](MANIFESTO.md)
 - [Build program](BUILD-PROGRAM.md)
@@ -53,6 +54,7 @@ Statuses are distinct: proposed, planned, active, implemented, verified, release
 - [Build registry](REGISTRY/README.md)
 
 ---
+
 [HuffmanMainNode Initiative](https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative) is the companion account-tokenization record.
 
 ## Documentation map
