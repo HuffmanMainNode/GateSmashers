@@ -15,6 +15,7 @@ The initial program is intended to begin with **13 builds in Generation 01**. Th
 - **GateSmashers:** this independent movement and build program.
 - **HuffmanMainNode Initiative:** [official record of the related account-tokenization initiative](https://github.com/HuffmanMainNode/HuffmanMainNode-Initiative).
 - **HuffmanMainNode GitHub profile:** [creator identity](https://github.com/HuffmanMainNode).
+- **2027 public engineering portfolio:** [HUFFMANMAINNODE-2027](https://github.com/HuffmanMainNode/HUFFMANMAINNODE-2027), the broader project index. GateSmashers admission remains governed by this repository's own criteria.
 
 The projects are connected by their creator and shared principles, but retain separate purposes, documentation, and proposed token concepts. Neither token is required to use software, read documentation, submit issues, or contribute.
 
